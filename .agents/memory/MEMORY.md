@@ -1,0 +1,1 @@
+- [Monad network config](monad-network-config.md) — chain IDs/RPC/explorer/MonadScan API URLs for testnet+mainnet; contracts can't read wallet tx history, so categorization must be off-chain.
